@@ -1,0 +1,6 @@
+Train_No,Route_Number,Start_Station,End_Station,Route_Sequence,Departure_Time,Arrival_Time,Estimated_Duration,Duration_Status,Station_Count
+12202,1,MADGOAN JN.,SAWANTWADI R,MADGOAN JN. -> KARMALI -> SAWANTWADI R,01:30:00,03:00:00,01:30:00,estimated from supplied endpoint schedule times,3
+11086,1,MADGOAN JN.,SAWANTWADI R,MADGOAN JN. -> KARMALI -> THIVIM -> SAWANTWADI R,06:00:00,07:22:00,01:22:00,estimated from supplied endpoint schedule times,4
+50108,1,MADGOAN JN.,SAWANTWADI R,MADGOAN JN. -> SURAVALI (H) -> MAJORDE JN. -> VERNA -> KARMALI -> THIVIM -> PERNEM -> MADURE (H) -> SAWANTWADI R,06:15:00,08:25:00,02:10:00,estimated from supplied endpoint schedule times,9
+10104,1,MADGOAN JN.,SAWANTWADI R,MADGOAN JN. -> KARMALI -> THIVIM -> PERNEM -> SAWANTWADI R,09:15:00,10:41:00,01:26:00,estimated from supplied endpoint schedule times,5
+12431,1,MADGOAN JN.,SAWANTWADI R,MADGOAN JN. -> SAWANTWADI R,10:10:00,11:10:00,01:00:00,estimated from supplied endpoint schedule times,2

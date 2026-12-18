@@ -1,0 +1,2 @@
+source_rows,verified_rows,missing_cells,missing_schedule_cells,filled_from_previous,filled_from_next,left_missing,duplicates_removed,possible_duplicate_rows,route_order_issues,duplicate_sequence_rows,sequence_gap_routes,distance_order_issues,rows_retained,rows_excluded,rows_corrected,rows_problematic
+186074,186074,0,0,0,0,0,0,0,0,0,5,0,186074,0,0,0

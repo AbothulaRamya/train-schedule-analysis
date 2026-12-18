@@ -1,0 +1,47 @@
+[data-testid="stSidebar"] {
+  background: #10243b;
+}
+
+[data-testid="stSidebar"] * {
+  color: #eef4f7;
+}
+
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] h2,
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] h3 {
+  color: #f2b64b;
+}
+
+.stApp {
+  background: #f3f6f7;
+}
+
+[data-testid="stAppViewContainer"] > .main {
+  color: #1d3448;
+}
+
+[data-testid="stMetric"] {
+  background: #ffffff;
+  border: 1px solid #e1e8eb;
+  border-top: 3px solid #197c78;
+  border-radius: 9px;
+  padding: 18px 20px;
+  box-shadow: 0 3px 12px rgba(16, 36, 59, 0.06);
+}
+
+[data-testid="stMetricLabel"] {
+  color: #55707d;
+}
+
+[data-testid="stMetricValue"] {
+  color: #102f43;
+}
+
+h1, h2, h3 {
+  color: #153c50;
+}
+
+div[data-testid="stDataFrame"] {
+  border: 1px solid #e1e8eb;
+  border-radius: 7px;
+  overflow: hidden;
+}

@@ -106,6 +106,16 @@ def test_analytics_calculates_group_metrics_and_filtering():
     assert filtered["kpis"]["averageJourneyLabel"] == "8h 00m"
 
 
+def test_analytics_filters_by_route_number():
+    schedule = sample_schedule()
+    schedule.loc[schedule["Train_No"] == 2, "Route_Number"] = 2
+
+    filtered = dispatch("analytics", {"route": ["2"]}, frame=schedule)
+
+    assert filtered["kpis"]["totalTrains"] == 1
+    assert filtered["kpis"]["scheduleRecords"] == 2
+
+
 def test_report_crosstabs_and_route_validation():
     schedule = sample_schedule()
     reports = build_reports(schedule)

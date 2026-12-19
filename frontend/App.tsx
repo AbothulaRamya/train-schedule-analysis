@@ -204,7 +204,7 @@ function App() {
             values={options?.routeNumbers ?? []}
             onChange={(value) => setFilters((current) => ({ ...current, route: value }))}
             id="filter-route"
-            disabled={!options || options.routeNumbers.length <= 1}
+            disabled={!options}
             hint={options && options.routeNumbers.length <= 1
               ? options.routeNumbers.length === 1
                 ? `Only route number ${options.routeNumbers[0]} is supplied; this filter cannot narrow results.`
